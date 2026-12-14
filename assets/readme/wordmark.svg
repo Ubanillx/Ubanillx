@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="238" viewBox="0 0 1200 238" role="img" aria-labelledby="title desc">
+  <title id="title">Ubanillx</title>
+  <desc id="desc">Fine mint lines trace the initial U beside the Ubanillx wordmark.</desc>
+
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0a1717"/>
+      <stop offset="1" stop-color="#0a211e"/>
+    </linearGradient>
+    <linearGradient id="mint" gradientUnits="userSpaceOnUse" x1="688" y1="-40" x2="1130" y2="203">
+      <stop stop-color="#163832"/>
+      <stop offset=".42" stop-color="#4fba98"/>
+      <stop offset=".6" stop-color="#91f6cc"/>
+      <stop offset="1" stop-color="#215b50"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1200" height="238" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="238" fill="url(#ink)"/>
+    <g id="ribbon" fill="none" stroke="url(#mint)" stroke-width="1.85" transform="translate(0 -8)">
+      <path d="M602 -23 C639 235 823 275 952 132 S751 41 1200 294"/>
+      <path d="M613 -23 C646 229 832 269 956 128 S756 46 1204 285"/>
+      <path d="M624 -23 C653 223 841 263 960 124 S761 51 1208 276"/>
+      <path d="M635 -23 C660 217 850 257 964 120 S766 56 1212 267"/>
+      <path d="M646 -23 C667 211 859 251 968 116 S771 61 1216 258"/>
+      <path d="M657 -23 C674 205 868 245 972 112 S776 66 1220 249"/>
+      <path d="M668 -23 C681 199 877 239 976 108 S781 71 1224 240"/>
+      <path d="M679 -23 C688 193 886 233 980 104 S786 76 1228 231"/>
+      <path d="M690 -23 C695 187 895 227 984 100 S791 81 1232 222"/>
+      <path d="M701 -23 C702 181 904 221 988 96 S796 86 1236 213"/>
+      <path d="M712 -23 C709 175 913 215 992 92 S801 91 1240 204"/>
+      <path d="M723 -23 C716 169 922 209 996 88 S806 96 1244 195"/>
+      <path d="M734 -23 C723 163 931 203 1000 84 S811 101 1248 186"/>
+      <path d="M745 -23 C730 157 940 197 1004 80 S816 106 1252 177"/>
+      <path d="M756 -23 C737 151 949 191 1008 76 S821 111 1256 168"/>
+      <path d="M767 -23 C744 145 958 185 1012 72 S826 116 1260 159"/>
+      <path d="M778 -23 C751 139 967 179 1016 68 S831 121 1264 150"/>
+      <path d="M789 -23 C758 133 976 173 1020 64 S836 126 1268 141"/>
+      <path d="M800 -23 C765 127 985 167 1024 60 S841 131 1272 132"/>
+      <path d="M811 -23 C772 121 994 161 1028 56 S846 136 1276 123"/>
+      <path d="M822 -23 C779 115 1003 155 1032 52 S851 141 1280 114"/>
+    </g>
+  </g>
+
+  <g id="wordmark" transform="translate(66 72) scale(.96)" fill="#f2f7f5" fill-rule="evenodd">
+    <path d="M0 0h19v61c0 15 8 23 23 23s23-8 23-23V0h19v62c0 25-16 40-42 40S0 87 0 62Z"/>
+    <path d="M98-3h18v39c5-8 14-13 25-13 21 0 35 16 35 39.5S162 102 141 102c-11 0-20-5-26-14v12H98Zm18 65.5c0 14 8 23.5 21 23.5s21-9.5 21-23.5S150 39 137 39s-21 9.5-21 23.5Z"/>
+    <path d="M182 62.5c0-23.5 14-39.5 35-39.5 11 0 20 5 26 14V25h17v75h-17V88c-6 9-15 14-26 14-21 0-35-16-35-39.5Zm18 0c0 14 8 23.5 21 23.5s21-9.5 21-23.5S234 39 221 39s-21 9.5-21 23.5Z"/>
+    <path d="M273 25h17v12c5-9 14-14 25-14 18 0 28 11 28 31v46h-18V57c0-12-5-18-16-18-11 0-18 8-18 21v40h-18Z"/>
+    <circle cx="365" cy="4" r="10.5" fill="#7fe4c4"/>
+    <path d="M356 25h18v75h-18Zm31-28h18v103h-18Zm31 0h18v103h-18Z"/>
+    <path d="M443 25h21l16 25 16-25h21l-26 37 27 38h-21l-17-26-17 26h-21l27-38Z"/>
+  </g>
+</svg>
